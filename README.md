@@ -4,12 +4,6 @@ A clean and minimal recipe discovery app built with Flutter. Supports both light
 
 ---
 
-## 📱 Screenshots
-
-> _Add your screenshots here_
-
----
-
 ## ✨ Features
 
 - 🔐 Email & Password Authentication (Firebase)
