@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644290060843",
+    "project_id": "flutterrecipe-a4060",
+    "storage_bucket": "flutterrecipe-a4060.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644290060843:android:f62eb5f112a339af3f006e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_recipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHNvPQMxRi7lda7ZIIwOV5rfceD9iaH_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
